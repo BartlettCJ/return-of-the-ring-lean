@@ -1,0 +1,11 @@
+Output of Check.lean in the recorded build (`lake build`: Lean 4.19.0, mathlib at commit
+c44e0c8ee63ca166450922a373c7409c5d26b00b).  All 38 files of OneRing/ compiled without errors.  Lean gave six
+style warnings, each about an unused section variable in a theorem of GeneralAggregateRouting.lean
+or GeneralAggregateGate.lean.
+
+Check.lean:5:0: @OneRing.GeneralAggregate.real_iff_numeric : ∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (f : V → V)
+  (T : ℕ) (a m : V → ℕ),
+  (∃ g h, OneRing.RealNumericCertificate f T a m g h) ↔ ∃ g h, OneRing.NumericCertificate f T a m g h
+Check.lean:6:0: 'OneRing.GeneralAggregate.real_iff_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:7:0: 'OneRing.GeneralAggregate.real_hasHost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:8:0: 'OneRing.GeneralAggregate.integer_core_with_endpoint_quota' depends on axioms: [propext, Classical.choice, Quot.sound]

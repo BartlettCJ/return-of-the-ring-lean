@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "This is the formal proof for a paper. Please cite the paper by its DOI."
+type: software
+title: "Return of the Ring: the Lean 4 proof of Theorem 1.1"
+authors:
+  - family-names: Bartlett
+    given-names: Chris
+    orcid: "https://orcid.org/0009-0001-3323-0131"
+license: MIT
+repository-code: "https://github.com/BartlettCJ/return-of-the-ring-lean"
+keywords:
+  - Lean 4
+  - formal verification
+  - functional graphs
+  - integer certificates
+  - network flows
+preferred-citation:
+  type: article
+  title: "Return of the Ring: Whole-Number Certificates for Every Endpoint Total"
+  authors:
+    - family-names: Bartlett
+      given-names: Chris
+      orcid: "https://orcid.org/0009-0001-3323-0131"
+  version: "1.01"
+  year: 2026
+  month: 11
+  doi: "10.5281/zenodo.24121981"
+  url: "https://doi.org/10.5281/zenodo.24121981"
